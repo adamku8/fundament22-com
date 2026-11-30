@@ -381,6 +381,23 @@ a.pp:hover .li{text-decoration:underline}
 .marr i:last-child{transform:scaleX(-1)}
 .mem figcaption{grid-column:1/-1;text-align:center;font-size:14.5px;color:var(--ink3);margin-top:6px}
 @media(max-width:700px){.mem{grid-template-columns:1fr}.marr{width:2px;height:26px;margin:0 auto;display:block;background:var(--or)}.marr i{display:none}.mcol{grid-template-columns:repeat(3,1fr)}.mcol .n{grid-column:1/-1}.mcol span{text-align:center;padding:9px 6px;font-size:14px}}
+/* Kdo jsme: víc vzduchu mezi bloky a uvnitř schématu firemního mozku. */
+#kdo-jsme .mem{margin-top:64px;gap:22px}
+#kdo-jsme .mcol{gap:12px}
+#kdo-jsme .mcol span{padding:13px 16px}
+#kdo-jsme .mcore{padding:36px 24px}
+#kdo-jsme .mcore small{margin-top:8px;font-size:14.5px}
+#kdo-jsme .marr{width:48px}
+#kdo-jsme .mem figcaption{margin-top:18px}
+#kdo-jsme .ours{margin-top:64px;padding:44px 44px 40px}
+#kdo-jsme .ours>p{margin-top:12px}
+#kdo-jsme .nums4{margin-top:34px;gap:28px 32px}
+#kdo-jsme .ours .tm{margin-top:30px}
+@media(max-width:700px){#kdo-jsme .mem{margin-top:44px;gap:12px}#kdo-jsme .marr{width:2px}#kdo-jsme .mcol span{padding:10px 6px}#kdo-jsme .ours{margin-top:44px;padding:26px 20px}}
+/* Závěrečná výzva: dvě volby, co návštěvník od AI čeká. */
+.band .btn.line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.85);box-shadow:none}
+.band .btn.line:hover{color:#fff;background:rgba(255,255,255,.12)}
+#ocekavani .cta{margin-top:0}
 </style>
 </head>
 <body>
@@ -592,7 +609,7 @@ a.pp:hover .li{text-decoration:underline}
 <div class="marr" aria-hidden="true"><i></i><i></i></div>
 <div class="mcore"><b>Firemní mozek</b><small>jedno místo, kde je zapsané, co u nás platí</small></div>
 <div class="marr" aria-hidden="true"><i></i><i></i></div>
-<div class="mcol"><p class="n">Agenti</p><span>Obchod</span><span>Support</span><span>Vývoj</span></div>
+<div class="mcol"><p class="n">Agenti</p><span>Obchod</span><span>Podpora</span><span>Vývoj</span></div>
 <figcaption>Lidé i agenti čtou ze stejného místa a zapisují do něj.</figcaption>
 </figure>
 <div class="ours">
@@ -606,6 +623,12 @@ a.pp:hover .li{text-decoration:underline}
 </div>
 <p class="tm">Zaokrouhlené průměry z vlastního měření v LOCO, listopad 2026.</p>
 </div>
+</div></section>
+
+<section class="band" id="ocekavani"><div class="wrap">
+<div><h2>Co od AI vlastně čekáte?</h2>
+<p>Lepší výkon, nebo nižší náklady? Na konzultaci zdarma projdeme, co z toho u vás dává smysl a kde začít.</p></div>
+<div class="cta"><a class="btn big white" href="#analyza" data-volba="vykon">Chci lepší výkon</a><a class="btn big line" href="#analyza" data-volba="naklady">Chci nižší náklady</a></div>
 </div></section>
 </main>
 
@@ -933,7 +956,7 @@ render();
     if(!window.gtag || !e.target.closest) return;
     var a=e.target.closest("a[href]"); if(!a) return;
     var h=a.getAttribute("href")||"";
-    if(/#analyza$/.test(h)){ var s=a.closest("section[id]"); gtag("event","cta_konzultace",{misto:s?s.id:(a.closest("footer")?"paticka":(a.closest("header")?"hlavicka":"jine"))}); }
+    if(/#analyza$/.test(h)){ var s=a.closest("section[id]"); var p={misto:s?s.id:(a.closest("footer")?"paticka":(a.closest("header")?"hlavicka":"jine"))}; if(a.getAttribute("data-volba")) p.volba=a.getAttribute("data-volba"); gtag("event","cta_konzultace",p); }
     else if(h.indexOf("calendar.app.google")>-1) gtag("event","klik_kalendar");
   });
   /* Jednou za návštěvu stránky: sekce Čtyři základy byla vidět (jmenovatel pro její konverzi). */
