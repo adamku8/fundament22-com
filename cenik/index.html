@@ -423,6 +423,9 @@ a.pp:hover .li{text-decoration:underline}
 .how ul li{position:relative;padding-left:20px;font-size:15px;line-height:1.45;color:var(--ink2)}
 .how ul li::before{content:"";position:absolute;left:2px;top:7px;width:9px;height:5px;border-left:2px solid var(--or);border-bottom:2px solid var(--or);transform:rotate(-45deg)}
 .hero.slim{padding-bottom:26px}
+#ocekavani .wrap{display:block;text-align:center}
+#ocekavani p{margin-left:auto;margin-right:auto}
+#ocekavani .cta{justify-content:center}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
 .grid4 .card{min-width:0}
 .grid4.pr h3{font-size:19px}
@@ -487,10 +490,10 @@ a.pp:hover .li{text-decoration:underline}
 </div>
 </div></section>
 
-<section class="band"><div class="wrap">
-<h2>Konzultace 30 minut zdarma.</h2>
-<p>Projdeme, co vás pálí a kterým agentem začít. Bez závazku.</p>
-<div class="cta"><a class="btn big" href="/#analyza">Chci konzultaci zdarma</a></div>
+<section class="band" id="ocekavani"><div class="wrap">
+<h2>Co od AI vlastně čekáte?</h2>
+<p>Lepší výkon, nebo nižší náklady? Na konzultaci zdarma projdeme, co z toho u vás dává smysl a kde začít.</p>
+<div class="cta"><a class="btn big" href="/#analyza" data-volba="vykon">Chci lepší výkon</a><a class="btn big white" href="/#analyza" data-volba="naklady">Chci nižší náklady</a></div>
 </div></section>
 </main>
 
@@ -580,7 +583,7 @@ a.pp:hover .li{text-decoration:underline}
     if(!window.gtag || !e.target.closest) return;
     var a=e.target.closest("a[href]"); if(!a) return;
     var h=a.getAttribute("href")||"";
-    if(/#analyza$/.test(h)) gtag("event","cta_konzultace");
+    if(/#analyza$/.test(h)){ var p={misto:"cenik"}; if(a.getAttribute("data-volba")) p.volba=a.getAttribute("data-volba"); gtag("event","cta_konzultace",p); }
     else if(h.indexOf("calendar.app.google")>-1) gtag("event","klik_kalendar");
   });
   var v=get();
