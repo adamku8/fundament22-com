@@ -418,7 +418,6 @@ a.pp:hover .li{text-decoration:underline}
 <p class="sub">S AI dnes pracuje skoro každý, ale končí to u jednotlivců. Každý si pomáhá sám a firma si z toho nic neuloží.</p>
 </div></section>
 
-<div data-ebook-cta="uvod-po-otazce" data-title="Nevíte, kde s AI začít?" data-text="Ebook zdarma AI ve firmě za 90 dní: jak vybrat jednu rutinu, vyzkoušet ji za čtyři týdny a spočítat, kolik času opravdu ušetří."></div>
 <section id="obory"><div class="wrap">
 <p class="eyebrow">Obory</p>
 <h2>Kde to umíme zavést.</h2>
@@ -489,7 +488,6 @@ a.pp:hover .li{text-decoration:underline}
 <article class="card"><p class="n">2 · Patra</p><h3>Další agenti a oddělení</h3><p class="price"><s>40 000 Kč</s> 20 000 Kč</p><p class="pn">zaváděcí cena za jedno patro · po jednom, jak je potřebujete</p><p>Na základy stavíme další patra: agenty a přehledy pro obchod, podporu, finance nebo marketing.</p></article>
 <article class="card"><p class="n">3 · Servis</p><h3>Péče o provoz</h3><p class="price">od 15 000 Kč</p><p class="pn">měsíčně · podle velikosti firmy</p><p>Staráme se, aby to běželo, a vedeme vás novinkami v AI. Co se osvědčí u nás, nasadíme i u vás.</p></article>
 </div>
-<p class="est">Ceny jsou bez DPH. Začíná se konzultací na 30 minut, ta je zdarma a k ničemu vás nezavazuje.</p>
 <div class="cta"><a class="btn big" href="#analyza">Chci konzultaci zdarma</a></div>
 </div></section>
 
@@ -500,30 +498,51 @@ a.pp:hover .li{text-decoration:underline}
 <noscript><p>Formulář potřebuje zapnutý JavaScript. Můžete nám také napsat na <a href="mailto:petr@locoglobal.ai">petr@locoglobal.ai</a>.</p></noscript>
 </div></section>
 
-<section id="co-je-ai-agent"><div class="wrap">
-<p class="eyebrow">Co je AI agent</p>
-<h2>AI agent, chatbot, nebo automatizace?</h2>
-<p class="sub">AI agent je program, který dostane úkol, sám si najde podklady a připraví výsledek ke schválení.</p>
-<div class="cmp">
-<article class="card"><h3>Chatbot</h3><dl>
-<div><dt>Co dělá</dt><dd>Odpovídá na otázky.</dd></div>
-<div><dt>Kdy pracuje</dt><dd>Když se ho někdo zeptá.</dd></div>
-<div><dt>Výsledek</dt><dd>Odpověď v chatu.</dd></div>
-<div><dt>Hodí se na</dt><dd>Dotazy návštěvníků webu.</dd></div></dl></article>
-<article class="card"><h3>Automatizace</h3><dl>
-<div><dt>Co dělá</dt><dd>Opakuje jeden krok podle pevných pravidel.</dd></div>
-<div><dt>Kdy pracuje</dt><dd>Když nastane přesně daná událost.</dd></div>
-<div><dt>Výsledek</dt><dd>Přenesená data.</dd></div>
-<div><dt>Hodí se na</dt><dd>Jednoduché přesuny dat mezi systémy.</dd></div></dl></article>
-<article class="card hl"><span class="pick">Tohle stavíme</span><h3>AI agent</h3><dl>
-<div><dt>Co dělá</dt><dd>Dostane úkol a připraví ho od začátku do konce.</dd></div>
-<div><dt>Kdy pracuje</dt><dd>Sám podle plánu, třeba každé ráno.</dd></div>
-<div><dt>Výsledek</dt><dd>Hotový podklad ke schválení.</dd></div>
-<div><dt>Hodí se na</dt><dd>Práci s textem, doklady a výjimkami.</dd></div></dl></article>
+<!-- Sekce Čtyři základy: model a názvy vrstev odpovídají mezikapitole „Čtyři základy" v ebooku AI ve firmě za 90 dní. Dvě cesty: konzultace (hlavní) a ebook (vedlejší). -->
+<style>
+.lay{max-width:860px;margin:34px auto 0;display:grid;gap:10px;padding:0}
+.lay .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ly{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-align:left;min-width:0}
+.ly .no{flex:none;width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-family:var(--mono);font-weight:700;font-size:14px;background:rgba(232,84,26,.1);color:var(--or2)}
+.ly b{display:block;font-family:var(--disp);font-weight:800;font-size:18px;line-height:1.25;letter-spacing:-.01em}
+.ly .d{display:block;font-size:15.5px;line-height:1.45;color:var(--ink2);margin-top:3px}
+.ly .tg{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--or2);background:rgba(232,84,26,.1);border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+.ly.brain{background:var(--dark);border-color:transparent;color:#fff;box-shadow:0 18px 44px rgba(16,20,58,.22)}
+.ly.brain .d{color:#C9CCE6}
+.ly.brain .no{background:var(--grad);color:#fff}
+.ly.brain .tg{color:#FFB27A;background:rgba(255,154,61,.16)}
+.lay figcaption{text-align:center;font-size:14.5px;color:var(--ink3);margin-top:6px}
+.way{max-width:860px;margin:34px auto 0;display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
+.way .card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;position:relative;min-width:0}
+.way .card p{flex:1}
+.way .card .btn{margin-top:18px}
+.way .lnk{margin-top:18px;font-weight:700;color:var(--or2);text-decoration:underline;text-underline-offset:3px;padding:8px 0}
+.way .k{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:8px}
+.way .hl .k{color:var(--or2)}
+.wayh{max-width:860px;margin:44px auto 0;text-align:center;font-family:var(--disp);font-weight:800;font-size:22px;letter-spacing:-.015em}
+@media(max-width:700px){.lay .row,.way{grid-template-columns:1fr}.ly{padding:16px}.ly .tg{margin-left:0;margin-top:6px}}
+</style>
+<section id="ctyri-zaklady"><div class="wrap">
+<p class="eyebrow">Na čem to stojí</p>
+<h2>Čtyři základy, díky kterým máte AI pod kontrolou</h2>
+<p class="sub">Každé ráno máte přehled reklamací. U sporných případů tým vidí návrh odpovědi a rozhodne, jestli ji odešle. Aby to fungovalo každý den, potřebuje AI čtyři základy. Vy určíte, kam má přístup, podle čeho pracuje a co musí schválit člověk.</p>
+<figure class="lay">
+<div class="row">
+<div class="ly"><span class="no">4a</span><span><b>Rutiny</b><span class="d">Práce na pozadí podle plánu, třeba každé ráno v šest.</span></span></div>
+<div class="ly"><span class="no">4b</span><span><b>Rozhraní pro lidi</b><span class="d">Ranní zpráva, fronta ke schválení, stránky.</span></span></div>
+</div>
+<div class="ly brain"><span class="no">3</span><span><b>Firemní mozek <span class="tg">zůstává u vás</span></b><span class="d">Zapsané know-how a jeden zdroj pravdy. Každá opravená chyba se stane pravidlem. Jsou to dokumenty na vašem úložišti, přečte je Claude, ChatGPT i Copilot.</span></span></div>
+<div class="ly"><span class="no">2</span><span><b>Jedna brána k systémům <span class="tg">standard MCP</span></b><span class="d">Určíte, ke kterým systémům má AI přístup: e‑shop, helpdesk, účetnictví. Zůstává záznam, kdo co volal.</span></span></div>
+<div class="ly"><span class="no">1</span><span><b>Mantinely a bezpečnost</b><span class="d">Žádný e‑mail, zpráva ani změna v systému bez vašeho schválení. Hesla ve správci hesel. Každá automatizace má strop nákladů.</span></span></div>
+<figcaption>Staví se zdola nahoru, ve stejném pořadí jako v ebooku AI ve firmě za 90 dní. Horní patro bez spodních nevydrží.</figcaption>
+</figure>
+<p class="wayh">Dvě cesty, jak začít</p>
+<div class="way">
+<article class="card hl"><p class="k">S námi</p><h3>Proberte první úlohu s expertem</h3><p>Odpovězte na pět krátkých otázek. Na konzultaci projdeme, kde by AI vašemu týmu ušetřila nejvíc práce. Konzultace trvá 30 minut, je zdarma a k ničemu vás nezavazuje.</p><a class="btn" href="#analyza">Přejít k 5 otázkám →</a></article>
+<article class="card"><p class="k">Vlastními silami</p><h3>Chcete začít sami?</h3><p>Podle plánu na 13 týdnů si vyberete první úlohu, nastavíte pravidla a změříte úsporu času. Celý postup je v ebooku a funguje i bez nás.</p><a class="lnk" href="#ebook" data-ebook-open="zaklady-sami">Získat ebook zdarma →</a></article>
 </div>
 </div></section>
 
-<div data-ebook-cta="po-co-je-agent"></div>
 <section id="pro-koho"><div class="wrap">
 <p class="eyebrow">Narovinu</p>
 <h2>Není to pro každého.</h2>
@@ -562,7 +581,6 @@ a.pp:hover .li{text-decoration:underline}
 </script>
 </div></section>
 
-<div data-ebook-cta="po-otazkach" data-title="Chcete to nejdřív zkusit sami?" data-text="V ebooku AI ve firmě za 90 dní je celý postup, který funguje i bez nás: výběr úlohy, pravidla, měření úspory a plán na 90 dní."></div>
 <section id="kdo-jsme"><div class="wrap">
 <p class="eyebrow">Kdo jsme</p>
 <h2>Nejdřív jsme to postavili u sebe.</h2>
@@ -580,10 +598,10 @@ a.pp:hover .li{text-decoration:underline}
 <ul class="todo"><li>Předávání práce mezi agenty bez člověka uprostřed</li></ul>
 </div>
 </div>
-<figure class="mem" aria-label="Lidé i agenti čtou z jedné paměti firmy">
+<figure class="mem" aria-label="Lidé i agenti čtou z jednoho firemního mozku">
 <div class="mcol"><p class="n">Lidé</p><span>Obchod</span><span>Podpora</span><span>Vedení</span></div>
 <div class="marr" aria-hidden="true"><i></i><i></i></div>
-<div class="mcore"><b>Paměť firmy</b><small>jedno místo, kde je zapsané, co u nás platí</small></div>
+<div class="mcore"><b>Firemní mozek</b><small>jedno místo, kde je zapsané, co u nás platí</small></div>
 <div class="marr" aria-hidden="true"><i></i><i></i></div>
 <div class="mcol"><p class="n">Agenti</p><span>Obchod</span><span>Support</span><span>Vývoj</span></div>
 <figcaption>Lidé i agenti čtou ze stejného místa a zapisují do něj.</figcaption>
@@ -685,7 +703,7 @@ const CATALOG = {
 const QUESTIONS = [
   { id:"industry", title:"V jakém oboru podnikáte?", hint:"Pět otázek, pak si domluvíme termín konzultace. Hned uvidíte, kterým agentem začít.", options:[
     {v:"ecom", t:"E-commerce"},
-    {v:"services", t:"Profesní služby", s:"Účetní, právní, poradenské a podobné firmy."},
+    {v:"services", t:"Profesní služby"},
     {v:"production", t:"Výroba a velkoobchod"},
     {v:"other", t:"Jiný obor"} ]},
   { id:"size", title:"Kolik vás ve firmě je?", cols:2, options:[
@@ -926,9 +944,15 @@ render();
     if(!window.gtag || !e.target.closest) return;
     var a=e.target.closest("a[href]"); if(!a) return;
     var h=a.getAttribute("href")||"";
-    if(/#analyza$/.test(h)) gtag("event","cta_konzultace");
+    if(/#analyza$/.test(h)){ var s=a.closest("section[id]"); gtag("event","cta_konzultace",{misto:s?s.id:(a.closest("footer")?"paticka":(a.closest("header")?"hlavicka":"jine"))}); }
     else if(h.indexOf("calendar.app.google")>-1) gtag("event","klik_kalendar");
   });
+  /* Jednou za návštěvu stránky: sekce Čtyři základy byla vidět (jmenovatel pro její konverzi). */
+  var zk=document.getElementById("ctyri-zaklady");
+  if(zk && "IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){ if(es[0].isIntersecting && window.gtag){ gtag("event","sekce_zobrazena",{sekce:"ctyri-zaklady"}); io.disconnect(); } },{threshold:0.4});
+    io.observe(zk);
+  }
   var v=get();
   if(v==="yes") load(); else if(v!=="no") bar.hidden=false;
 })();
